@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kostumet Popullore të Shqipërisë së Mesme</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #8b0000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        section {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #8b0000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kostumet Popullore të Shqipërisë së Mesme</h1>
+    <p>Trashëgimia kulturore shqiptare</p>
+</header>
+
+<nav>
+    <a href="#hyrje">Hyrje</a>
+    <a href="#meshkuj">Meshkuj</a>
+    <a href="#femra">Femra</a>
+    <a href="#rendesia">Rëndësia</a>
+</nav>
+
+<section id="hyrje">
+    <div class="card">
+        <h2>Hyrje</h2>
+        <p>
+            Shqipëria e Mesme ka një traditë të pasur të kostumeve popullore, 
+            të cilat dallohen për elegancën dhe detajet e punuara me dorë.
+        </p>
+    </div>
+</section>
+
+<section id="meshkuj">
+    <div class="card">
+        <h2>Kostumi i Meshkujve</h2>
+        <p>
+            Kostumi tradicional për meshkuj përfshin tirqit, jelekun, 
+            këmishën e bardhë dhe qeleshen. Ngjyrat janë kryesisht të errëta.
+        </p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Albanian_traditional_clothing.jpg" alt="Kostum meshkujsh">
+    </div>
+</section>
+
+<section id="femra">
+    <div class="card">
+        <h2>Kostumi i Femrave</h2>
+        <p>
+            Gratë vishnin fustane të qëndisura me motive tradicionale, 
+            përparëse dhe shami me ngjyra të ndezura.
+        </p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Albanian_woman_traditional_dress.jpg" alt="Kostum femrash">
+    </div>
+</section>
+
+<section id="rendesia">
+    <div class="card">
+        <h2>Rëndësia Kulturore</h2>
+        <p>
+            Kostumet popullore janë një pjesë e rëndësishme e identitetit shqiptar 
+            dhe përdoren në festa, dasma dhe aktivitete kulturore.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 - Projekt shkollor</p>
+</footer>
+
+</body>
+</html>
